@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SpeechBubble</string>
+    <string name="captured_photo">captured photo</string>
+    <string name="speech_bubble">speech bubble</string>
+    <string name="Type_here">Type here</string>
+    <string name="save">save</string>
+    <string name="share">share</string>
+    <string name="delete">delete</string>
+    <string name="take_a_picture">take a picture</string>
+</resources>
